@@ -28,6 +28,7 @@ The Python scripts and notebooks in this repository cover the following methodol
 
 ## 👥 Authors, Affiliations and Contributions
 **Mayank Bajaj, Fathima Zahara, Manjari Kiran, Roy Karnati***
+
 School of Life Sciences, University of Hyderabad, Hyderabad – 500046, India
 
 **M.B.**: Writing original manuscript draft, visualisation, validation, investigation of in-silico and in-vitro methodology, formal analysis, and data curation. **F.Z.**: writing, review and editing manuscript, development and validation of 9-gene signature, visualisation, formal analysis, and data curation. **M.K.:** supervision of prognostic signature development, writing, review and editing manuscript, formal analysis, and data curation. **R.K.:** Conceptualisation, writing, review and editing manuscript, data analysis, supervision, project administration, and funding acquisition. All authors have read and agreed to the published version of the manuscript.
