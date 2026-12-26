@@ -26,11 +26,13 @@ The Python scripts and notebooks in this repository cover the following methodol
 * **Survival and Prognostic Analysis**: Implementation of Kaplan-Meier methods and univariate/bivariate Cox proportional hazards regression models to assess the clinical relevance of the OCM signature.
 * **Tumor Microenvironment Analysis**: Integration with CIBERSORTx deconvolution methods to estimate the relative fractions of 22 distinct human hematopoietic cell phenotypes and correlate them with the OCM signature.
 
-## 👥 Authors and Affiliations
-* **Mayank Bajaj**
-* **Roy Karnati***
+## 👥 Authors, Affiliations and Contributions
+* **Mayank Bajaj, Fathima Zahara, Manjari Kiran, Roy Karnati***
+School of Life Sciences, University of Hyderabad, Hyderabad – 500046, India
 
-*Translational Biology Laboratory, Department of Animal Biology, School of Life Sciences, University of Hyderabad, Hyderabad – 500046, Telangana, India*.
+**M.B.**: Writing original manuscript draft, visualisation, validation, investigation of in-silico and in-vitro methodology, formal analysis, and data curation. **F.Z.**: writing, review and editing manuscript, development and validation of 9-gene signature, visualisation, formal analysis, and data curation. **M.K.:** supervision of prognostic signature development, writing, review and editing manuscript, formal analysis, and data curation. **R.K.:** Conceptualisation, writing, review and editing manuscript, data analysis, supervision, project administration, and funding acquisition. All authors have read and agreed to the published version of the manuscript.
+
+*Corresponding author
 
 ## 🚀 Getting Started
 
