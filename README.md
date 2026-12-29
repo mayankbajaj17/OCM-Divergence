@@ -42,3 +42,21 @@ School of Life Sciences, University of Hyderabad, Hyderabad – 500046, India
 2.  Navigate to the Releases section on the right-hand sidebar of this repository and download the `Raw Data OCM Divergence.zip` archive from the `v1.0-Raw-Data-OCM-Divergence` release.
 3.  Unzip the `Raw Data OCM Divergence.zip` file to access the underlying expression matrices and generated figures.
 4.  Open the scripts within the `Analysis-Code/` directory using Jupyter Notebook, Google Colab, or your preferred Python IDE to review or rerun the analyses.
+
+## 9-gene weighted OCM signature (R scripts)
+
+Derived in TCGA (1000-trial repeated-split Cox-LASSO) and validated with fixed weights in CGGA.
+Genes: MTHFD2, PCYT2, CEPT1, GLRX, GCLM, SHMT1, AHCY, MTHFS, TYMS.
+Scripts are in `Analysis-Code/9gene_signature_R/`. Edit the paths in the CONFIG block at the top of each script.
+
+| Step | Script | Purpose |
+|---|---|---|
+| 1 | `ocm_tcga_DAS_full_pipeline.R` | TCGA 1000-trial LASSO, selection frequency, weights |
+| 2 | `cgga_build_analysis_plots_DAS.R` | Build CGGA cohort, score, KM and forest plots |
+| 3 | `ocm_dual_volcano_DAS.R` | Per-gene HR by IDH stratum (dual volcano) |
+| 4 | `ocm_signature_prune_eval.R` | 10-, 9- and 8-gene versions |
+| 5 | `cgga_exclusion_counts.R` | CGGA patient flow |
+| 6 | `ocm_final_figures_9gene.R` | Final weights, KM grid, forest plot |
+| 7 | `ocm_multivariable_and_leave_one_out.R` | Multivariable Cox, leave-one-gene-out |
+| 8 | `ocm_multivariable_figures.R` | Multivariable and clinical-variable figures |
+| 9 | `ocm_tcga_subgroup_KM.R` | TCGA KM by risk group within age, grade and gender |
